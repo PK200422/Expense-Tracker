@@ -1,0 +1,18 @@
+[
+    {
+        "date": "2025-09",
+        "total_budget": 80000.0,
+        "categories": {
+            "Housing": 24000.0,
+            "Food": 12000.0,
+            "Transport": 8000.0,
+            "Healthcare": 8000.0,
+            "Utilities": 8000.0,
+            "Entertainment": 4000.0,
+            "Shopping": 4000.0,
+            "Savings": 8000.0,
+            "Others": 4000.0
+        },
+        "notes": []
+    }
+]

@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "description": "mobile recharge",
+        "amount": 300.0,
+        "due_date": "2025-09-04",
+        "category": "Utilities",
+        "recurring": true,
+        "frequency": "monthly",
+        "paid": true
+    },
+    {
+        "id": 2,
+        "description": "mobile recharge",
+        "amount": 300.0,
+        "due_date": "2025-10-04",
+        "category": "Utilities",
+        "recurring": true,
+        "frequency": "monthly",
+        "paid": false
+    },
+    {
+        "id": 3,
+        "description": "recharge",
+        "amount": 300.0,
+        "due_date": "2025-09-04",
+        "category": "Bills",
+        "recurring": true,
+        "frequency": "monthly",
+        "paid": true
+    },
+    {
+        "id": 4,
+        "description": "recharge",
+        "amount": 300.0,
+        "due_date": "2025-10-04",
+        "category": "Bills",
+        "recurring": true,
+        "frequency": "monthly",
+        "paid": false
+    }
+]
